@@ -1,7 +1,0 @@
-This will eventually changed into a better format but for now this will do
-
-12/12/26 
-
-I have search trough roboflow and downloaded all the required datasets needed for the startup. I have then uploaded 1459 images. Applied preprocessing such as same scale and orientation and verified that classes are set.
-
-There are 3 classes, of which are broccoli (194), carrot (955) and courgette (360).

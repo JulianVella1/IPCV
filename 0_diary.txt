@@ -1,0 +1,15 @@
+This will eventually changed into a better format but for now this will do
+
+12/12/26 
+
+I have search trough roboflow and downloaded all the required datasets needed for the startup. I have then uploaded 1459 images. Applied preprocessing such as same scale and orientation and verified that classes are set.
+
+There are 3 classes, of which are broccoli (194), carrot (955) and courgette (360).
+
+13/12/26
+
+Started the first colab notebook, prepped the images and labels to be used for the model training and experimented with the training of the images by using a couple to test
+
+Overall, model accuracy is 95.7%, being the broccoli the worse (87.3%). Both carrot and courgette achieved a near perfect accuracy.
+
+Afterwards, took an image of each class from the validation to test the model. Courgette achieved the highest of 94$ confidence while intial the carrot the lowest, being 70% confidence. I have noticed as well that the image picked for the carrot had edited black bars which hindered the score. Taking the same image without any edits, raised the score to 92% which shows a difference of 22% accuracy gained from removing black bars on top of the carrot
