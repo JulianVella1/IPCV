@@ -1,0 +1,13 @@
+train: ../train/images
+val: ../valid/images
+test: ../test/images
+
+nc: 3
+names: ['broccoli', 'carrot', 'courgette']
+
+roboflow:
+  workspace: julian-vella
+  project: food_age_project
+  version: 2
+  license: Platform Dataset License 1.0
+  url: https://universe.roboflow.com/julian-vella/food_age_project/dataset/2
