@@ -1,0 +1,6 @@
+train: /content/drive/MyDrive/Colab Notebooks/Home_Assignment/practice_split/train_with_mixed.txt
+val: /content/drive/MyDrive/Colab Notebooks/Home_Assignment/practice_split/valid_reviewed.txt
+names:
+  0: broccoli
+  1: carrot
+  2: courgette
