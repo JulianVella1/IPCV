@@ -1,0 +1,4 @@
+date,item_id,photo_number,crown_area,hsv_lower,hsv_upper,yellow_mask_score,median_brightness,trial_condition,identity_source,condition_review
+2026-12-15,broccoli_01,20261215215302,"(2000, 1350, 2450, 1850)","(19, 150, 30)","(25, 255, 255)",0.09511111111111112,27.0,little yellowing,manual reference,required
+2026-12-16,broccoli_01,20261216192730,"(1950, 1500, 2350, 1950)","(19, 150, 30)","(25, 255, 255)",9.698333333333334,35.0,moderate yellowing,manual reference,required
+2026-12-17,broccoli_01,20261217193524,"(2100, 1650, 2500, 2100)","(19, 150, 30)","(25, 255, 255)",88.2611111111111,52.0,pronounced yellowing,manual reference,required

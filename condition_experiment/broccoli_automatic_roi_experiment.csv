@@ -1,0 +1,4 @@
+date,item_id,identity_source,roi_method,yellow_score_percent,review,manual_condition,days_since_first_photo
+2026-12-15,broccoli_01,manually assigned,relative to YOLO broccoli box,0.07390439968882358,required,dark green with the slightest tint of yellow,0
+2026-12-16,broccoli_01,manually assigned,relative to YOLO broccoli box,11.827540535242111,required,"yellowish tint on the green florets, especially on the edges",1
+2026-12-17,broccoli_01,manually assigned,relative to YOLO broccoli box,82.71508755014548,required,pronounced yellowing,2
